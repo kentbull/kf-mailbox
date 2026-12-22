@@ -10,8 +10,8 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "falcon>=4.0.2",
-    "hio>=0.7.19",
-    "keri @ git+https://github.com/WebOfTrust/keripy.git",
+    "hio @ git+https://github.com/kentbull/hio.git@22412a3ea9f8ab40a412f72bcfa94b3efe4be199",
+    "keri @ git+https://github.com/kentbull/keripy.git@b602a59665e0e8cea86d54dbfce22adc044b26a4",
 ]
 
 [dependency-groups]
